@@ -13,10 +13,11 @@
       ]
     }
   ],
-  "rewrites": [
+  "redirects": [
     {
-      "source": "/((?!assets/|logo\\.png|.*\\..*).*)",
-      "destination": "/index.html"
+      "source": "/((?!assets/|logo\\.png).+)",
+      "destination": "/",
+      "permanent": false
     }
   ]
 }
